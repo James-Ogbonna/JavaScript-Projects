@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card Builder</title>
+  </head>
+  <body>
+    <h1>Build Your Profile Card</h1>
+    <label for="nameInput">Name:</label>
+    <input type="text" id="nameInput" placeholder="Your name" />
+    <br /><br />
+    <label for="ageInput">Age:</label>
+    <input type="number" id="ageInput" placeholder="Your age" />
+    <br /><br />
+    <label for="colourInput">Favourite Colour:</label>
+    <input type="color" id="colourInput" value="#2563EB" />
+    <br /><br />
+    <label for="studentCheck">
+      <input type="checkbox" id="studentCheck" />
+      I am a student
+    </label>
+    <br /><br />
+    <button id="buildBtn">Build My Profile Card</button>
+    <!-- The card will appear here -->
+    <div id="profileCard"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

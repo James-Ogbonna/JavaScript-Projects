@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Traffic Light Simulator</title>
+  </head>
+  <body>
+    <h1>Traffic Light</h1>
+    <div
+      id="light"
+      style="
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: gray;
+        margin: 20px auto;
+        transition: 0.5s;
+      "
+    ></div>
+    <div style="text-align: center">
+      <button data-signal="red">Red</button>
+      <button data-signal="yellow">Amber</button>
+      <button data-signal="green">Green</button>
+    </div>
+    <h2 id="instruction" style="text-align: center"></h2>
+    <script src="script.js"></script>
+  </body>
+</html>
